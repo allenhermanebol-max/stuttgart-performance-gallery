@@ -1,0 +1,89 @@
+MEDIA SOURCES
+=============
+
+Project policy:
+- No official Porsche media was downloaded or embedded.
+- No Porsche logo, crest or official brand mark is used.
+- Website images are local project assets in public/media/.
+- Generated car imagery is intentionally generic and brand-neutral.
+
+1. Design concept reference
+   Title/Description: Premium dark automotive website concept for Stuttgart Performance Gallery.
+   Source: OpenAI image generation in this Codex session.
+   URL: N/A - generated locally in C:\Users\Anwender\.codex\generated_images\019ec2f1-8a49-7f80-bf5e-1ea3d95e96f3
+   License/Usage note: AI-generated concept reference for this project; not sourced from an official automotive website.
+   Usage: Internal visual reference for implementation.
+
+2. Hero road image
+   Title/Description: Generic luxury sports coupe on a dark alpine road.
+   Source: OpenAI image generation in this Codex session.
+   URL: N/A - generated locally.
+   License/Usage note: AI-generated project asset; no official Porsche media or logo.
+   Usage: Hero section, Open Graph preview, gallery.
+   Local file: public/media/hero-road.png
+
+3. Studio sedan image
+   Title/Description: Generic luxury electric performance sedan in a black studio.
+   Source: OpenAI image generation in this Codex session.
+   URL: N/A - generated locally.
+   License/Usage note: AI-generated project asset; brand-neutral.
+   Usage: Gallery section.
+   Local file: public/media/studio-sedan.png
+
+4. Wheel detail image
+   Title/Description: Generic performance wheel, brake and fender detail.
+   Source: OpenAI image generation in this Codex session.
+   URL: N/A - generated locally.
+   License/Usage note: AI-generated project asset; no logo or official design claim.
+   Usage: Gallery section.
+   Local file: public/media/wheel-detail.png
+
+5. Interior cockpit image
+   Title/Description: Generic premium automotive cockpit with ambient lighting.
+   Source: OpenAI image generation in this Codex session.
+   URL: N/A - generated locally.
+   License/Usage note: AI-generated project asset; no official Porsche interior used.
+   Usage: Gallery section.
+   Local file: public/media/interior-cockpit.png
+
+6. Tunnel motion image
+   Title/Description: Generic sports car silhouette passing through a modern tunnel.
+   Source: OpenAI image generation in this Codex session.
+   URL: N/A - generated locally.
+   License/Usage note: AI-generated project asset; brand-neutral.
+   Usage: Experience section and gallery.
+   Local file: public/media/tunnel-motion.png
+
+
+EXTERNAL BUY LINK RESEARCH
+==========================
+
+Checked on 2026-06-13.
+
+1. Porsche Deutschland official website
+   URL: https://www.porsche.com/germany/
+   Usage: Official Porsche Germany destination reference.
+
+2. Porsche Finder Germany
+   URL: https://finder.porsche.com/de/de-DE/search
+   Usage: "New & Used Porsche" and model availability links.
+
+3. Porsche Car Configurator Germany
+   URL: https://models.porsche.com/de-DE/model-start
+   Usage: "Configure Your Porsche" and configure similar model links.
+
+4. Porsche Approved used cars Germany
+   URL: https://www.porsche.com/germany/approvedused/porscheapproved/usedcar/
+   Usage: "Porsche Approved" link card.
+
+5. Porsche dealer search Germany
+   URL: https://www.porsche.com/de/de-DE/dealersearch/
+   Usage: "Find a Porsche Center" and "Book a Test Drive" link cards.
+
+6. AutoScout24 Porsche overview/search
+   URL: https://www.autoscout24.de/auto/porsche/
+   Usage: "Luxury Pre-Owned Market" link card.
+
+7. mobile.de Porsche marketplace search
+   URL: https://suchen.mobile.de/auto/porsche.html
+   Usage: Researched as an additional reputable marketplace option; not currently displayed because automated checks returned bot-protection/403.
